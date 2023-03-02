@@ -1,5 +1,3 @@
-// _Sidebar-WeView.md
-
 <details>
 <summary>📝 스프링 부트 쇼핑몰 프로젝트 with JPA</summary>
 <div markdown="1">
